@@ -1,0 +1,869 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "patient1",
+            "password": "douwh12",
+            "name": "Ted Alexander",
+            "role": "patient",
+            "citizen_id": "CID001",
+            "assigned_staff": [
+                2,
+                3,
+                8
+            ]
+        },
+        {
+            "id": 2,
+            "username": "nurse1",
+            "password": "soweo123",
+            "name": "Farah Ho",
+            "role": "registered_nurse",
+            "assigned_patients": [
+                1,
+                6
+            ],
+            "available": true
+        },
+        {
+            "id": 3,
+            "username": "np1",
+            "password": "svhoho23",
+            "name": "Jenifer Nguyen",
+            "role": "nurse_practitioner",
+            "assigned_patients": [
+                1
+            ],
+            "available": true
+        },
+        {
+            "id": 4,
+            "username": "consultant1",
+            "password": "weuoc2",
+            "name": "Dr. Vincent Vuong",
+            "role": "senior_consultant",
+            "assigned_patients": [],
+            "available": false
+        },
+        {
+            "id": 5,
+            "username": "manager1",
+            "password": "vsodo17",
+            "role": "manager",
+            "name": "Regine Tan",
+            "assigned_patients": []
+        },
+        {
+            "id": 6,
+            "username": "patient2",
+            "password": "sdoo32",
+            "name": "Alice Smith",
+            "role": "patient",
+            "citizen_id": "CID002",
+            "assigned_staff": [
+                2
+            ]
+        },
+        {
+            "id": 8,
+            "username": "mltLee",
+            "password": "demodemo",
+            "name": "Mei Lee Tan",
+            "role": "nurse_practitioner",
+            "assigned_patients": [
+                1
+            ],
+            "available": true
+        },
+        {
+            "id": 9,
+            "username": "sheeee",
+            "password": "eeeena121",
+            "name": "Sheena Ee",
+            "role": "registered_nurse",
+            "assigned_patients": [],
+            "available": true
+        }
+    ],
+    "patient_logs": [
+        {
+            "id": 1,
+            "patient_id": 1,
+            "mood": 7,
+            "pain_level": 3,
+            "feelings": "Feeling better today",
+            "timestamp": "03/10/2025 09:30",
+            "author": "Ted Alexander",
+            "author_role": "patient"
+        },
+        {
+            "id": 2,
+            "patient_id": 1,
+            "mood": 6,
+            "pain_level": 4,
+            "feelings": "Some discomfort",
+            "timestamp": "02/10/2025 14:20",
+            "author": "Ted Alexander",
+            "author_role": "patient"
+        },
+        {
+            "id": 3,
+            "patient_id": 1,
+            "mood": 9,
+            "pain_level": 2,
+            "feelings": "Great",
+            "timestamp": "05/10/2025 00:59",
+            "author": "Ted Alexander",
+            "author_role": "patient"
+        },
+        {
+            "id": 4,
+            "patient_id": 1,
+            "mood": 3,
+            "pain_level": 8,
+            "feelings": "I feel really bad",
+            "timestamp": "05/10/2025 01:05",
+            "author": "Ted Alexander",
+            "author_role": "patient"
+        },
+        {
+            "id": 5,
+            "patient_id": 1,
+            "mood": 6,
+            "pain_level": 3,
+            "feelings": "I am ok",
+            "timestamp": "05/10/2025 13:41",
+            "author": "Ted Alexander",
+            "author_role": "patient"
+        },
+        {
+            "id": 6,
+            "patient_id": 1,
+            "mood": 9,
+            "pain_level": 9,
+            "feelings": "I feel much better",
+            "timestamp": "25/10/2025 15:22",
+            "author": "Ted Alexander",
+            "author_role": "patient"
+        }
+    ],
+    "medical_logs": [
+        {
+            "id": 1,
+            "patient_id": 1,
+            "heart_rate": 72,
+            "blood_pressure": "120/80",
+            "eyesight": "20/20",
+            "notes": "Vitals stable",
+            "timestamp": "03/10/2025 10:00",
+            "author": "Farah Ho",
+            "author_role": "registered_nurse"
+        },
+        {
+            "id": 2,
+            "patient_id": 6,
+            "heart_rate": 72,
+            "blood_pressure": "120/80",
+            "eyesight": "20/20",
+            "notes": "In good status",
+            "timestamp": "25/10/2025 01:07",
+            "author": "Farah Ho",
+            "author_role": "registered_nurse"
+        },
+        {
+            "id": 3,
+            "patient_id": 1,
+            "heart_rate": 72,
+            "blood_pressure": "120/80",
+            "eyesight": "20/20",
+            "notes": "He is great now",
+            "timestamp": "25/10/2025 15:23",
+            "author": "Farah Ho",
+            "author_role": "registered_nurse"
+        }
+    ],
+    "appointments": [
+        {
+            "id": 1,
+            "patient_id": 1,
+            "staff_id": 2,
+            "patient_name": "Ted Alexander",
+            "staff_name": "Farah Ho",
+            "date": "27/10/2025",
+            "time": "15:22",
+            "status": "scheduled",
+            "notes": "Check overall"
+        }
+    ],
+    "notifications": [
+        {
+            "id": 1,
+            "message": "New patient log from Ted Alexander",
+            "timestamp": "05/10/2025 00:59"
+        },
+        {
+            "id": 2,
+            "message": "New patient log from Ted Alexander",
+            "timestamp": "05/10/2025 01:05"
+        },
+        {
+            "id": 3,
+            "message": "New patient log from Ted Alexander",
+            "timestamp": "05/10/2025 13:41"
+        },
+        {
+            "id": 4,
+            "message": "Alice Smith assigned to Jenifer Nguyen. He is sick with aids",
+            "timestamp": "18/10/2025 15:46"
+        },
+        {
+            "id": 5,
+            "message": "Patient Ted Alexander has been reassigned away from you.",
+            "timestamp": "23/10/2025 13:38",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 6,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 13:38",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 7,
+            "message": "Manager note for Ted Alexander: Sick with fever",
+            "timestamp": "23/10/2025 13:38",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 8,
+            "message": "Patient Ted Alexander has been reassigned away from you.",
+            "timestamp": "23/10/2025 13:39",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 9,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 13:39",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 10,
+            "message": "Manager note for Ted Alexander: Vomitting",
+            "timestamp": "23/10/2025 13:39",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 11,
+            "message": "Patient Ted Alexander has been reassigned away from you.",
+            "timestamp": "23/10/2025 13:39",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 12,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 13:39",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 13,
+            "message": "Manager note for Ted Alexander: Vomitting",
+            "timestamp": "23/10/2025 13:39",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 14,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 13:42",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 15,
+            "message": "Manager note for Ted Alexander: Vomitting",
+            "timestamp": "23/10/2025 13:42",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 16,
+            "message": "Patient Ted Alexander has been reassigned away from you.",
+            "timestamp": "23/10/2025 13:42",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 17,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 13:42",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 18,
+            "message": "Manager note for Ted Alexander: Vomitting",
+            "timestamp": "23/10/2025 13:42",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 19,
+            "message": "Patient Ted Alexander has been reassigned away from you.",
+            "timestamp": "23/10/2025 13:43",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 20,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 13:43",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 21,
+            "message": "Manager note for Ted Alexander: Vomitting",
+            "timestamp": "23/10/2025 13:43",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 22,
+            "message": "Patient Ted Alexander has been reassigned away from you.",
+            "timestamp": "23/10/2025 13:44",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 23,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 13:44",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 24,
+            "message": "Manager note for Ted Alexander: Vomitting",
+            "timestamp": "23/10/2025 13:44",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 25,
+            "message": "Patient Ted Alexander has been reassigned away from you.",
+            "timestamp": "23/10/2025 14:13",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 26,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 14:13",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 27,
+            "message": "Manager note for Ted Alexander: Fever, vomitting",
+            "timestamp": "23/10/2025 14:13",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 28,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 17:00",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 29,
+            "message": "Manager note for Ted Alexander: Testing multiple assignment",
+            "timestamp": "23/10/2025 17:00",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 30,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "23/10/2025 17:06",
+            "recipient_ids": [
+                4
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 31,
+            "message": "Manager note for Ted Alexander: Testing  assignment",
+            "timestamp": "23/10/2025 17:06",
+            "recipient_ids": [
+                4
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 32,
+            "message": "New patient added: John Doe ",
+            "timestamp": "23/10/2025 21:22",
+            "recipient_ids": null,
+            "recipient_roles": null
+        },
+        {
+            "id": 33,
+            "message": "New staff added: Mei Lee Tan (Nurse Practitioner)",
+            "timestamp": "23/10/2025 21:24",
+            "recipient_ids": null,
+            "recipient_roles": null
+        },
+        {
+            "id": 34,
+            "message": "You have been assigned patient John Doe .",
+            "timestamp": "23/10/2025 21:27",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 35,
+            "message": "Manager note for John Doe : Do regular checkup of this patient. Asymptomatic patient",
+            "timestamp": "23/10/2025 21:27",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 36,
+            "message": "New patient added: John cena",
+            "timestamp": "23/10/2025 21:39",
+            "recipient_ids": null,
+            "recipient_roles": null
+        },
+        {
+            "id": 37,
+            "message": "You have been assigned patient Alice Smith.",
+            "timestamp": "24/10/2025 21:36",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 38,
+            "message": "Manager note for Alice Smith: Sick",
+            "timestamp": "24/10/2025 21:36",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 39,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "24/10/2025 22:20",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 40,
+            "message": "Manager note for Ted Alexander: Testing assignment of staff",
+            "timestamp": "24/10/2025 22:20",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 41,
+            "message": "You have been assigned patient Ted Alexander.",
+            "timestamp": "25/10/2025 01:10",
+            "recipient_ids": [
+                3
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 42,
+            "message": "New staff added: Sheena Ee (Registered Nurse)",
+            "timestamp": "25/10/2025 01:48",
+            "recipient_ids": null,
+            "recipient_roles": null
+        },
+        {
+            "id": 43,
+            "message": "New patient added: Minh Duc",
+            "timestamp": "25/10/2025 01:49",
+            "recipient_ids": null,
+            "recipient_roles": null
+        },
+        {
+            "id": 44,
+            "message": "Farah Ho has been assigned patient Alice Smith.",
+            "timestamp": "25/10/2025 15:10",
+            "recipient_ids": [
+                2
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 45,
+            "message": "Mei Lee Tan has been assigned patient Ted Alexander.",
+            "timestamp": "25/10/2025 15:12",
+            "recipient_ids": [
+                8
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 46,
+            "message": "Manager note for Ted Alexander: Treat him carefully",
+            "timestamp": "25/10/2025 15:12",
+            "recipient_ids": [
+                8
+            ],
+            "recipient_roles": null
+        },
+        {
+            "id": 47,
+            "message": "New patient log from Ted Alexander",
+            "timestamp": "25/10/2025 15:22",
+            "recipient_ids": [
+                2,
+                3,
+                8
+            ],
+            "recipient_roles": [
+                "registered_nurse",
+                "nurse_practitioner"
+            ]
+        },
+        {
+            "id": 48,
+            "message": "New appointment scheduled for Ted Alexander",
+            "timestamp": "25/10/2025 15:24",
+            "recipient_ids": null,
+            "recipient_roles": null
+        },
+        {
+            "id": 49,
+            "message": "Emergency help request from Ted Alexander",
+            "timestamp": "26/10/2025 16:05",
+            "recipient_ids": [
+                2,
+                3,
+                8
+            ],
+            "recipient_roles": [
+                "registered_nurse",
+                "nurse_practitioner"
+            ]
+        }
+    ],
+    "staff_feedback": [
+        {
+            "id": 1,
+            "log_id": 2,
+            "feedback": "Could provide more details",
+            "consultant_name": "Dr. Vincent Vuong",
+            "timestamp": "25/10/2025 01:08"
+        },
+        {
+            "id": 2,
+            "log_id": 3,
+            "feedback": "great",
+            "consultant_name": "Dr. Vincent Vuong",
+            "timestamp": "25/10/2025 15:30"
+        }
+    ],
+    "assignment_history": [
+        {
+            "timestamp": "18/10/2025 16:24",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "18/10/2025 16:24",
+            "staff_id": 2,
+            "patient_id": 6,
+            "action": "assign"
+        },
+        {
+            "timestamp": "18/10/2025 16:24",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "18/10/2025 16:24",
+            "staff_id": 3,
+            "patient_id": 6,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 13:38",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 13:38",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 13:39",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 13:39",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 13:39",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 13:39",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 13:42",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 13:42",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 13:42",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 13:43",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 13:43",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 13:44",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 13:44",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 14:13",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 14:13",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 17:00",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 17:01",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 17:06",
+            "staff_id": 4,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 21:27",
+            "staff_id": 3,
+            "patient_id": 7,
+            "action": "assign"
+        },
+        {
+            "timestamp": "23/10/2025 21:35",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "23/10/2025 21:36",
+            "staff_id": null,
+            "patient_id": 7,
+            "action": "delete_account"
+        },
+        {
+            "timestamp": "23/10/2025 21:39",
+            "staff_id": null,
+            "patient_id": 9,
+            "action": "delete_account"
+        },
+        {
+            "timestamp": "24/10/2025 21:36",
+            "staff_id": 2,
+            "patient_id": 6,
+            "action": "assign"
+        },
+        {
+            "timestamp": "24/10/2025 22:20",
+            "staff_id": 2,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "25/10/2025 01:10",
+            "staff_id": 3,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "25/10/2025 01:51",
+            "staff_id": null,
+            "patient_id": 10,
+            "action": "delete_account"
+        },
+        {
+            "timestamp": "25/10/2025 15:07",
+            "staff_id": 2,
+            "patient_id": 6,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "25/10/2025 15:08",
+            "staff_id": 2,
+            "patient_id": 6,
+            "action": "assign"
+        },
+        {
+            "timestamp": "25/10/2025 15:10",
+            "staff_id": 2,
+            "patient_id": 6,
+            "action": "unassign"
+        },
+        {
+            "timestamp": "25/10/2025 15:10",
+            "staff_id": 2,
+            "patient_id": 6,
+            "action": "assign"
+        },
+        {
+            "timestamp": "25/10/2025 15:12",
+            "staff_id": 8,
+            "patient_id": 1,
+            "action": "assign"
+        },
+        {
+            "timestamp": "25/10/2025 15:13",
+            "staff_id": 9,
+            "patient_id": null,
+            "action": "delete_account"
+        },
+        {
+            "timestamp": "25/10/2025 15:15",
+            "staff_id": 9,
+            "patient_id": null,
+            "action": "delete_account"
+        },
+        {
+            "timestamp": "25/10/2025 15:17",
+            "staff_id": null,
+            "patient_id": 10,
+            "action": "delete_account"
+        }
+    ]
+}
